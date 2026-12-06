@@ -1,0 +1,34 @@
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0a0a0a;
+}
+
+/* The canvas fills the whole window; the overlay hides everything outside the 3:2 hole. */
+#game-frame {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+#game-frame canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#ui-root {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Position and size are set from fitContain(); the huge shadow paints the opaque overlay around the hole. */
+#frame-hole {
+  position: absolute;
+  box-shadow: 0 0 0 100vmax #000;
+}

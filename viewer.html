@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Voxel Asteroids — model viewer</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #101418; color: #9fe; font: 13px monospace; }
+    #panel { position: fixed; top: 0; left: 0; bottom: 0; width: 270px; padding: 10px; background: #000a; overflow: auto; }
+    #panel button { display: block; width: 100%; margin: 2px 0; padding: 4px; background: #123; color: #9fe; border: 1px solid #345; cursor: pointer; text-align: left; }
+    #panel button.sel { background: #246; border-color: #9fe; }
+    #info { white-space: pre; margin-top: 10px; line-height: 1.5; }
+    #legend span { font-weight: bold; }
+  </style>
+</head>
+
+<body>
+  <div id="panel">
+    <div id="legend"><span style="color:#f44">red = +X (nose)</span> · <span style="color:#4f4">green = +Y (up)</span> ·
+      <span style="color:#48f">blue = +Z (screen down)</span> · <span style="color:#f0f">magenta = marker</span></div>
+    <p>Keys: ↑/↓ model · T top-down · O oblique · F footprint + radius overlay</p>
+    <div id="list"></div>
+    <div id="info"></div>
+  </div>
+  <script type="module" src="/src/debug/viewer.ts"></script>
+</body>
+
+</html>
